@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sonicviz"
+version = "0.4.0"
+description = "Keyboard-controlled audio visuals powered by CAVA"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "src/sonicviz/licenses/*.txt"]
+authors = [{name = "Tom Perrocheau"}]
+dependencies = ["pygame-ce>=2.5.3,<3", "moderngl>=5.12,<6"]
+
+[project.urls]
+Repository = "https://github.com/Bot0m/sonicviz"
+Issues = "https://github.com/Bot0m/sonicviz/issues"
+Documentation = "https://github.com/Bot0m/sonicviz#readme"
+
+[project.scripts]
+sonicviz = "sonicviz.app:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sonicviz = ["shaders/*", "licenses/*"]

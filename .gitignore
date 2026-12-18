@@ -1,0 +1,26 @@
+
+# Organisation Codex : données locales et fichiers réinstallables
+.DS_Store
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+node_modules/
+.build/
+.next/
+.dart_tool/
+DerivedData/
+/build/
+/dist/
+/outputs/
+/work/
+.agents/apex/runs/
+__pycache__/
+.venv/
+*.egg-info/
+.pytest_cache/

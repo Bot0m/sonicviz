@@ -1,0 +1,37 @@
+[
+  {
+    "file": "northern_lights.frag",
+    "upstream": "https://github.com/karlstav/cava/blob/1.0.0/output/shaders/northern_lights.frag",
+    "original_sha256": "6f1db345afb41b08d1dc91e2b5624bdf2779c35a12efac5e2ab7c0b324360971"
+  },
+  {
+    "file": "orion_circle.frag",
+    "upstream": "https://github.com/karlstav/cava/blob/1.0.0/output/shaders/orion_circle.frag",
+    "original_sha256": "2690453531d3720b3a3dc7574c5b7f6a9551a3550fcae553a0f2aa7c24f693c6"
+  },
+  {
+    "file": "orion_circle_rotate.frag",
+    "upstream": "https://github.com/karlstav/cava/blob/1.0.0/output/shaders/orion_circle_rotate.frag",
+    "original_sha256": "a314078479590518ce4d6dfef2ad98c7e2f41b5e673e00adb803197a6de6d9c8"
+  },
+  {
+    "file": "orion_saturn_subring.frag",
+    "upstream": "https://github.com/karlstav/cava/blob/1.0.0/output/shaders/orion_saturn_subring.frag",
+    "original_sha256": "7dbc9e2a393ddad057ce8dfed31fbbab80a9c12efc6ee904fb47d7666ae42468"
+  },
+  {
+    "file": "orion_saturn_core.frag",
+    "upstream": "https://github.com/karlstav/cava/blob/1.0.0/output/shaders/orion_saturn_core.frag",
+    "original_sha256": "5e97a9c2cf39ed5575da36b23f991fb574f091cc7e6cfb22b96f5423d1208222"
+  },
+  {
+    "file": "bar_spectrum.frag",
+    "upstream": "https://github.com/karlstav/cava/blob/1.0.0/output/shaders/bar_spectrum.frag",
+    "original_sha256": "93b37f029b0107200598bfc3da3b7eeafeb84709a26372856281c67eb68e3917"
+  },
+  {
+    "file": "winamp_line_style_spectrum.frag",
+    "upstream": "https://github.com/karlstav/cava/blob/1.0.0/output/shaders/winamp_line_style_spectrum.frag",
+    "original_sha256": "8f303c908f8396a9cde55e6290e49359755f6bad6c200f22d53f22a912e6660b"
+  }
+]
