@@ -4,7 +4,6 @@ class Sonicviz < Formula
   desc "Terminal and graphical audio visualizer powered by CAVA"
   homepage "https://github.com/Bot0m/sonicviz"
   url "https://github.com/Bot0m/sonicviz/releases/download/v0.4.0/sonicviz-0.4.0-macos-arm64.tar.gz"
-  version "0.4.0"
   sha256 "6e25c2932578fd7d1ba581c706a487ac3574532f3d4f45a119b9ba5066347a34"
   license "MIT"
 
